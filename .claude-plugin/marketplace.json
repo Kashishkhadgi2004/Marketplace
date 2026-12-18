@@ -1,0 +1,22 @@
+{
+    "name": "Kashish-marketplace",
+    "owner": {
+        "name": "kashish",
+        "email": "kashishkhadgi03@gmail.com",
+        "url": "https://github.com/"
+    },
+    "metadata": {
+        "description": "Marketplace for people wanting to build cool websites.",
+        "version": "1.0.0"
+    },
+    "plugins": [
+        {
+            "name": "website-dev",
+            "source": "./plugins/website-dev",
+            "description": "Commands, Agents, Hooks and Tools for building Websites.",
+            "version": "1.0.0",
+            "category": "web design",
+            "keywords": ["web design"]
+        }
+    ]
+}
