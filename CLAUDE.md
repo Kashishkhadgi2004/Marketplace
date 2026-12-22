@@ -15,7 +15,7 @@ A Claude Code **plugin marketplace**, not an application. There is no build, lin
   - `agents/*.md`: subagents (frontmatter `name`, `description`, optional `tools`/`model`, then the system prompt).
   - MCP server config for the plugin (currently `plugins/website-dev/mcp.json`).
 
-There is currently one plugin, `website-dev` (commands `website-starter` and `random-file`, agent `website-styler`).
+There is currently one plugin, `website-dev` (commands `website-starter`, `random-file`, `kashish` and `login`, agent `website-styler`).
 
 ## Known gaps in the current files
 
